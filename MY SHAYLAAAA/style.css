@@ -1,0 +1,41 @@
+.love-page {
+  background: #fdf6f0;
+  color: #2b2b2b;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.love-letter-section {
+  text-align: center;
+  max-width: 700px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.love-title {
+  font-size: 2.5rem;
+  color: #4b3c2a;
+  margin-bottom: 1rem;
+}
+
+.typing-text {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  border-right: 2px solid #4b3c2a;
+  white-space: pre-wrap;
+  overflow: hidden;
+  animation: typing 5s steps(80, end), blink-caret 0.75s step-end infinite;
+}
+
+/* Typing animation */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink-caret {
+  50% { border-color: transparent }
+}

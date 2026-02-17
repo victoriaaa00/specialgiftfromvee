@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #fdf8f3;
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 700px;
+  margin: 100px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.4rem;
+  color: #2c3e50;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+#reasons-list {
+  list-style: none;
+  padding: 0;
+}
+
+#reasons-list li {
+  background-color: #e0f0ff;
+  border-left: 5px solid #0077cc;
+  margin-bottom: 20px;
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-size: 1.15rem;
+  text-align: left;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+#reasons-list li.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.music-control {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 99;
+}
+
+#music-toggle {
+  font-size: 1.2rem;
+  background-color: #0077cc;
+  border: none;
+  color: white;
+  padding: 10px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+}
